@@ -2,7 +2,13 @@
 
 A free, mobile-first French learning website for English- and Telugu-speaking learners, from A0 toward NCLC 7.
 
-## Current release: curriculum and review studio
+## Current release: v0.4 — Phonetics Academy
+
+- Dedicated spelling and diacritics studio, accent keyboard, spelling dictation and floating Top/Menu links.
+- 36 reference sounds, 12 contrast pairs, blind listening, 11 connected speech topics, eight-question checkpoint and saved sound progress.
+- [Master curriculum plan](docs/CURRICULUM_PLAN.md) · [Release notes](CHANGELOG.md)
+
+Previous release testing is described below; v0.4 has source and structural verification only.
 
 - All 26 alphabet lessons, IPA, approximate Telugu and English phonetics, articulation instructions, 79 illustrated vocabulary entries and pronunciation quizzes.
 - 30 guided A0–B2 lessons with 83 example phrases and seven learning modes.
