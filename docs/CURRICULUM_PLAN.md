@@ -57,3 +57,12 @@ Mobile-first dashboard with visible Top and Menu navigation, short units, progre
 
 ## Current implementation
 v0.3 adds spelling and diacritic lesson (five mark types, 15 illustrated-by-type word examples, IPA, bilingual explanations, normal/slow speech), meaning pairs, ligatures, capitalization, apostrophes/hyphens, punctuation and spelling aloud, five-question quiz, eight-word dictation with accent keyboard, persistent Top/Menu links. Existing lessons and storage keys preserved. Source match and structural checks passed; live browser testing and French educator review not completed for v0.3. Device speech is not native recorded audio. Curriculum remains partial.
+
+### v0.4 implementation update
+- Added 36 reference sounds (12 oral vowels, four nasal vowels, three glides, 17 consonants), using OQLF inventory with regional caveats and loanword extension.
+- Each sound has word IPA, English/Telugu meanings, articulation guidance, common spelling patterns, normal/slow device audio and saved practiced state.
+- Search/filter by sound, spelling or word; 12 contrast pairs with randomized blind listening practice; 11 connected-speech/Canadian pronunciation topics; eight-question checkpoint with explanations.
+- New menu entry; existing A–Z, spelling, review, lessons, exam and storage keys preserved.
+- Source round-trip, counts and new ID uniqueness verified. Browser execution, audio, iPhone layout, educator review and live deployment are not verified for this release.
+
+Next: visual grammar and verb academy, followed by structured A1–A2 units. Foundation mastery remains partial until further practice and expert review.
